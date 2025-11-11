@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Hubungi Saya</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="animated-bg"></div>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Form Request Project</h2>
+    <form>
+      <label>Nama Lengkap:</label>
+      <input type="text" placeholder="Masukkan nama anda" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Masukkan email anda" required>
+
+      <label>Jenis Layanan:</label>
+      <select required>
+        <option value="">-- Pilih Layanan --</option>
+        <option>Request Pembuatan Website</option>
+        <option>Konsultasi Teknologi</option>
+        <option>Review Portfolio</option>
+      </select>
+
+      <label>Deskripsi / Pesan:</label>
+      <textarea placeholder="Tulis detail proyek atau pesan anda..." required></textarea>
+
+      <label><input type="checkbox" required> Saya menyetujui syarat dan ketentuan.</label>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Dibuat untuk tugas Web Programming | 
+      <a href="https://itpln.ac.id" target="_blank">ITPLN</a></p>
+  </footer>
+</body>
+</html>

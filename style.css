@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  background-color: #0a0a40;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.animated-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #070768, #59067a, #6f14c5, #03162c);
+  background-size: 400% 400%;
+  animation: diagonalFlow 30s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes diagonalFlow {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(10, 10, 40, 0.7);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffd700;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 80px;
+  text-align: left;
+}
+
+.photo-box {
+  width: 250px;
+  height: 250px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  background: rgba(255,255,255,0.1);
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intro-text h1 .highlight {
+  color: #ffd700;
+}
+
+/* About & Skills */
+.about, .skills, .portfolio, .contact {
+  max-width: 900px;
+  margin: 100px auto;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Skills Bar */
+.skill-list .bar {
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.fill {
+  height: 10px;
+  background: #ffd700;
+  border-radius: 10px;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+th, td {
+  padding: 12px;
+  color: white;
+  text-align: center;
+}
+th {
+  background: rgba(0,0,0,0.3);
+}
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+input, select, textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+}
+button {
+  background: #ffd700;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+button:hover {
+  background: #ffcc00;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: white;
+  background: rgba(0,0,0,0.3);
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+}
